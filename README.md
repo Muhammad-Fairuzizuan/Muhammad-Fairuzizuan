@@ -30,4 +30,3 @@ I build practical software, explore secure system design, and experiment with lo
 #### Connect
 
 [![Email](https://img.shields.io/badge/Email-muhammadfairuzizuan01@gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=F59E0B&labelColor=21262D)](mailto:muhammadfairuzizuan01@gmail.com)
-- **Email:** [muhammadfairuzizuan01@gmail.com](mailto:muhammadfairuzizuan01@gmail.com)
