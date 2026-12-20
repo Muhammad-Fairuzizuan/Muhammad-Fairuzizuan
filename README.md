@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/Amber-Gaze-IV-Transparent.svg" alt="ASCII Gaze Banner" width="100%" />
+</p>
 
-<!--
-**Muhammad-Fairuzizuan/Muhammad-Fairuzizuan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Muhammad Fairuzizuan `(Zuan)`
+**Informatics Student** · Focusing on **Cybersecurity** & **AI Engineering**
 
-Here are some ideas to get you started:
+I build practical software, explore secure system design, and experiment with local LLMs. Currently sharpening my fundamentals in defensive security, backend architecture, and applied AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Connect
+- **Email:** [muhammadfairuzizuan01@gmail.com](mailto:muhammadfairuzizuan01@gmail.com)
